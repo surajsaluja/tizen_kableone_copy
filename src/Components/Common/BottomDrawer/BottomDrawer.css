@@ -1,0 +1,42 @@
+/* Bottom Drawer styles */
+.bottom-drawer {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: var(--BLACK-BG);;
+    border-radius: 20px 20px 0 0;
+    z-index: 51;
+    height: 100%;
+    min-height: 30%;
+    transform: translateY(100%);
+    opacity: 0;
+    transition: transform 0.3s ease-in-out, opacity 0.3s ease-in-out;
+  }
+  
+  .drawer-closed {
+    transform: translateY(100%); 
+    opacity: 0;
+  }
+  
+  .drawer-open {
+    transform: translateY(0);
+    opacity: 1;
+  }
+  
+  /* Content styles inside the drawer */
+  .drawer-content {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    /* overflow: hidden; */
+    padding: 20px;
+    box-sizing: border-box;
+  }
+
+  .back-btn-bottom-drawer{
+    color: white;
+    font-size: 2.5vw;
+
+  }
+  

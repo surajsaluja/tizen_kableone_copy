@@ -1,0 +1,121 @@
+.menuContainer {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    max-width: 5vw;
+    background-color: black;
+    position: absolute;
+    z-index: 100;
+    transition: opacity 0.3s ease; /* Smooth animation */
+    opacity: 0.8; /* default opacity when closed */
+    height: 100%;
+    background: linear-gradient(
+  90deg,
+  rgba(var(--debug-color), 1) 0%,
+  rgba(var(--debug-color), 0) 100%
+);
+}
+
+.menu-wrapper{
+    display: flex;
+    height: 100%;
+}
+
+.menuContainer_focused {
+    max-width: 96vw;
+    opacity: 1; /* fully visible when open */
+    width: 100%;
+}
+.menuScrollingWrapper {
+    overflow-y: hidden;
+    flex-shrink: 1;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-top: 20vh;
+}
+
+.menu-logo-container {
+    align-items: center;
+    display: flex;
+    /* height: 13vw; */
+    justify-content: start;
+    /* margin: 7vh 0; */
+   position: absolute;
+    height: 20vh;
+    left: 0.7vw;
+}
+
+.menu-logo {
+    max-width: 7vw;
+}
+
+.menu-logo-small {
+    max-width: 4vw;
+}
+
+.menuItem {
+    background-color: initial;
+    border: .1em solid #0000;
+    border-radius: .5em;
+    box-sizing: border-box;
+    color: azure;
+    display: flex;
+    height: 5.5vh;
+    margin: 1.5vh;
+    /* padding: .5em; */
+    width: 2.5vw;
+    /* opacity: 0.6; slightly faded by default */
+    transition: opacity 0.5s ease;
+    display: flex;
+    /* justify-content: ; */
+}
+
+/* .menuContainer .menuItem .focusableButton_text{
+width: 0;
+}
+
+.menuContainer_focused .menuItem .focusableButton_text{
+width: 100%;
+}  */
+
+.menuContainer_focused .menuItem {
+    width: 11vw;
+    opacity: 1;
+}
+
+.menuItem_focused {
+    border-color: var(--THEME-RED);
+    background-color: var(--THEME-RED) !important;
+}
+
+.menuItem_focused .focusableButton_icon svg{
+    fill: white !important;
+}
+
+.menuItem span {
+    display: flex;
+    margin: 0 3px;
+    align-items: center;
+}
+
+.menuItem_focused span {
+    /* font-weight: 700; */
+    stroke-width: 1px;
+    /* text-shadow: 1px 0 currentColor, -1px 0 currentColor; */
+    color: white;
+}
+
+.menuItem .focusableButton_icon {
+    font-size: 2vw;
+}
+
+.menuItem .focusableButton_text {
+    font-size: 1.1vw;
+}
+
+.menu-item-selected{
+    background-color: #2b2a2a;
+}

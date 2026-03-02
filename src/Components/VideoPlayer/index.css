@@ -1,0 +1,218 @@
+/* src/VideoPlayer.css */
+.video-container {
+  width: 100vw;
+  height: 100vh;
+  position: fixed;
+  top: 0;
+  left: 0;
+  background: var(--BLACK-BG);
+}
+
+.video-player {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.icon-overlay {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  color: white;
+  z-index: 20;
+  opacity: 0.8;
+  transition: opacity 0.3s ease-in-out;
+  /* pointer-events: none; Prevent mouse events on icons */
+}
+
+.icon-overlay::before,
+.icon-overlay::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  width: 100%;
+  height: 50%;
+}
+
+.icon-overlay::before {
+  top: 0;
+  background: linear-gradient(to bottom, rgb(0, 0, 0), transparent);
+}
+
+.icon-overlay::after {
+  bottom: 0;
+  background: linear-gradient(to top, rgba(0, 0, 0), transparent);
+}
+
+.icon-overlay.hide {
+  display: none;
+}
+
+.icon-overlay.show {
+  display: flex;
+}
+
+.seek-icon {
+  position: absolute;
+  top: 36%;
+  font-size: 3vw;
+  width: 100%;
+  color: azure;
+}
+
+.seek-icon .forward {
+  position: relative;
+  left: 56%;
+  display: flex;
+  align-items: center;
+  animation-duration: 0.4s;
+  animation-fill-mode: forwards;
+}
+
+.seek-icon .rewind {
+  position: relative;
+  left: 36%;
+  display: flex;
+  align-items: center;
+  animation-duration: 0.4s;
+  animation-fill-mode: forwards;
+}
+
+/* .seek-icon  p{
+    font-size: 2vw;
+} */
+
+.play-icon {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  font-size: 1.5vw;
+  transform: translate(-50%, -50%);
+  color: azure;
+}
+
+.video-player::cue {
+  line-height: 1.5;
+}
+
+.playPauseRipple {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 7vw;
+  color: rgb(255, 255, 255);
+  opacity: 0;
+  pointer-events: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  z-index: 10;
+}
+
+.playPauseRipple svg{
+  fill: white;
+  width: 1em;
+  height: 1em;
+}
+
+.playPauseRipple.show {
+  animation: fadeIn 3s ease-in, fadeOut 3s ease-out;
+  opacity: 1 !important;
+}
+
+.forward span,
+.rewind span {
+  display: flex;
+  margin: 0px 10px;
+}
+
+.animate-slide-right {
+  animation-name: slideRight;
+}
+
+.animate-slide-left {
+  animation-name: slideLeft;
+}
+
+.rewind i {
+  transform: rotate(180deg);
+}
+
+@keyframes rippleEffect {
+  0% {
+    transform: translate(-50%, -50%) scale(0.6);
+    opacity: 1;
+    box-shadow: 0 0 0 0 rgba(255, 255, 255, 1);
+    /* Red shadow */
+  }
+
+  50% {
+    box-shadow: 0 0 30px 15px rgba(255, 255, 255, 0.5);
+    /* Red glow */
+  }
+
+  100% {
+    transform: translate(-50%, -50%) scale(1.5);
+    opacity: 0;
+    box-shadow: 0 0 60px 30px rgba(255, 255, 255, 0);
+    /* Fade out */
+  }
+}
+
+@keyframes fadeOut {
+  0% {
+    opacity: 1;
+  }
+
+  100% {
+    opacity: 0;
+  }
+}
+
+/* Animate right (forward) */
+@keyframes slideRight {
+  0% {
+    transform: translateX(0);
+    opacity: 0;
+  }
+
+  100% {
+    transform: translateX(20px);
+    opacity: 1;
+  }
+}
+
+/* Animate left (rewind) */
+@keyframes slideLeft {
+  0% {
+    transform: translateX(0);
+    opacity: 0;
+  }
+
+  100% {
+    transform: translateX(-20px);
+    opacity: 1;
+  }
+}
+
+.movie-description-box {
+      position: absolute;
+    width: 95vw;
+    height: 8vh;
+    top: 10vh;
+    left: 1vw;
+    z-index: 100;
+    background-color: #0000006e;
+    border-radius: 10px;
+    border-left: 10px solid red;
+    padding-left: 10px;
+    color: white;
+    font-size: 1.3vw;
+}

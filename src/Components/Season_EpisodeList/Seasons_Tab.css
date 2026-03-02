@@ -1,0 +1,76 @@
+.season-container {
+    display: flex;
+    height: 100%;
+  }
+
+.season-tabs{
+    display: flex;
+    height: 100%;
+    flex-direction: column;
+    width: 21vw;
+}
+
+.seasonsTabScrollingWrapper {
+    overflow-y: hidden;
+    flex-shrink: 1;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.tab_season {
+    width: 90%;
+    height: 4em;
+    background-color: transparent;
+    border-color:transparent;
+    border-style: solid;
+    box-sizing: border-box;
+    border-radius: 0.5em;
+    margin: 0.5em;
+    border-width: 0.1em;
+    padding: 0.5em 1em;
+    display: flex;
+    justify-content: center;
+}
+
+.tab_season .focusableButton_text{
+    display: flex;
+    flex: 1 1 auto;
+}
+
+.tab_season span{
+    color: var(--BTN-WHITE3);
+    font-size: 1.5em;
+    font-weight: var(--BUTTON2-MEDIUM-WEIGHT);
+    line-height: var(--BUTTON2-MEDIUM-HEIGHT);
+}
+
+.tab_season_focused{
+    border-color: white;
+}
+
+.episodes-length {
+    display: none;
+}
+
+.tab_season_focused .episodes-length{
+    display: inline-flex;
+    color: #ccc;
+    font-size: 0.7em;
+}
+
+.tab_season_selected span{
+    color: var(--BTN-WHITE1);
+    font-size: 1.5em;   
+     font-weight: var(--BUTTON2-SEMIBOLD-WEIGHT);
+    line-height: var(--BUTTON2-SEMIBOLD-HEIGHT);
+}
+
+.season-button-text{
+    display: flex;
+    flex: 1 1 auto;
+    align-items: center;
+    justify-content: space-between;
+}
+

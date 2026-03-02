@@ -1,0 +1,16 @@
+.defaultFocusClass{
+    color: var(--THEME-RED);
+}
+
+.focusableButton_icon{
+    display: inline-flex;
+}
+
+.focusableButton_icon svg{
+    fill: white;
+    width: 1em;
+    height: 1em;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}

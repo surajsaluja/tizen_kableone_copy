@@ -1,0 +1,79 @@
+.settings_icons{
+    position: absolute;
+    font-size: 1.7vw;
+    display: flex;
+    right: 2vw;
+    align-items: center;
+    /* padding: 0.15em 0.2em 0px 0.2em; */
+    width: auto;
+    font-weight: 500;
+    margin-block-start: 1em;
+}
+
+
+.popup_settingButton {
+    border-style: solid;
+    border-width: 2px;
+    border-radius: 4px;
+    padding: 6px;
+    border-color: transparent;
+    background-color: transparent;
+    text-wrap-mode:nowrap;
+    display: flex;
+    color: azure;
+    margin-left: 1.2vw;
+    pointer-events: fill;
+}
+
+.popup_settingButton .focusableButton_icon {
+    font-size: larger;
+    padding: 0 5px 0 0;
+}
+
+
+.popup_settingButton_focus {
+    border-color: azure;
+    background-color: #232425c4;
+}
+
+
+.popup_backButton{
+    position: absolute;
+    /* top: 5%; */
+    left: 20px;
+    font-size: 2vw;
+    /* transform: translate(-50%, -50%); */
+    background-color: rgba(115, 133, 159, 0.5);
+    border-radius: 50%;
+    box-sizing: content-box;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* padding: 0.15em 0.2em 0px 0.2em; */
+    padding: 5px;
+    margin-block-start: 1em;
+    color: white;
+    pointer-events: fill;
+}
+
+
+
+
+.popup_backButton_focus {
+    /* color: var(--THEME-RED); */
+    border: 2px solid white;
+}
+
+.popup_backButton_focus .focusableButton_icon svg{
+    fill: var(--THEME-RED);
+}
+
+.popup_title{
+    position: absolute;
+    left: 50%;
+    text-transform: uppercase;
+    transform: translate(-50%, 0%);
+    font-size: 2vw;
+    font-weight: bold;
+    color: white;
+}
